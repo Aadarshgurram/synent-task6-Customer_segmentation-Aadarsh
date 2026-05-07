@@ -107,10 +107,9 @@ The Elbow Method was used to determine the optimal number of clusters.
 
 ### Result
 Optimal number of clusters:
-```python
 k = 5
 
-Project Structure
+### Project Structure
 synent-task6-customersegmentation-aadarsh/
 │
 ├── data/
@@ -126,6 +125,7 @@ synent-task6-customersegmentation-aadarsh/
 │
 ├── README.md
 └── requirements.txt
+
 How to Run the Project
 Step 1 — Clone Repository
 git clone <repository-link>
@@ -133,44 +133,31 @@ Step 2 — Install Dependencies
 pip install -r requirements.txt
 Step 3 — Run Notebook
 
-Open:
-
+### Open:
 customer_segmentation.ipynb
-
 Run all cells.
 
-Business Insights
+### Business Insights
 Customers can be grouped into meaningful purchasing segments.
 High-income customers do not always spend more.
 Premium customers contribute significantly to revenue.
 Personalized marketing strategies can improve business performance.
-Future Improvements
+
+### Future Improvements
 Add customer recommendation system
 Build interactive dashboard using Streamlit
 Apply advanced clustering algorithms
 Add customer lifetime value prediction
-Output
-Customer clusters
-Cluster visualizations
-Business insights
-Customer behavior analysis
-Internship Task Reference
 
-This project is completed for:
+### Output
+<img width="860" height="628" alt="Screenshot 2026-05-07 130226" src="https://github.com/user-attachments/assets/0b7b34ca-0b3f-48c1-bb21-9665f2f3bf32" />
+<img width="1038" height="722" alt="image" src="https://github.com/user-attachments/assets/9cae5f0f-5dda-474f-964a-a3f6d81ed14e" />
 
-Task 6 — Customer Segmentation
 
-Requirements included:
 
-Data preprocessing
-Apply K-Means clustering
-Visualize customer clusters
-Generate insights from customer behavior
-Author
-
-Aadarsh
+### Author
+Gurram Aadarsh
 B.Tech CSE (AI & ML)
 
-License
-
+### License
 This project is created for educational and internship purposes.
